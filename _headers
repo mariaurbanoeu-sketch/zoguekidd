@@ -1,0 +1,10 @@
+/sec/*
+  Cache-Control: public, max-age=2592000
+/cine/*
+  Cache-Control: public, max-age=2592000
+/img/*
+  Cache-Control: public, max-age=2592000
+/letra/*
+  Cache-Control: public, max-age=2592000
+/video/*
+  Cache-Control: public, max-age=2592000
